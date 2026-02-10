@@ -1,6 +1,6 @@
-PDFBooklet User Manual
+# PDFBooklet User Manual
 
-Welcome
+## Welcome
 
 Thank you for using PDFBooklet! This application helps you create professional booklet impositions from PDF files for printing, binding, and distribution.
 
